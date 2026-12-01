@@ -1,5 +1,7 @@
 # DocQuery
 
+**[Try the live demo](https://sid-kumar-22.github.io/docquery/)** — Search the sample handbook or choose your own text file. The demo runs in your browser without signing in.
+
 ![Handbook query with cited answer](DocQuery-demo.png)
 
 A starter API for indexing organization-specific documents and answering questions with retrieved passages. Each customer receives an API key. Every document list, delete, and vector search is constrained to that key's tenant.
